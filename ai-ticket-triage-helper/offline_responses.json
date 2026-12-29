@@ -1,0 +1,97 @@
+{
+  "vpn": {
+    "category": "Network/VPN",
+    "priority": "P2",
+    "priority_reason": "One user is fully blocked from VPN access with a client meeting at 11:00 and no workaround mentioned.",
+    "likely_cause": "The \"authentication failed\" error right after Connect usually means the credentials, MFA prompt, or account state is being rejected, such as an expired or recently changed password or a locked account. The ticket does not confirm which of these applies.",
+    "first_checks": [
+      "Verify the user's identity using company records, not the phone number in the ticket.",
+      "Check the directory account for lockout, disabled status, or a recent password expiry or change.",
+      "Check the VPN authentication logs for this user's failed attempts and the reason code.",
+      "Confirm MFA or the authenticator method is working and the user's device is registered.",
+      "Ask the user to restart the VPN client and retry once, then note the exact error text."
+    ],
+    "route_to": "IT Infrastructure",
+    "questions_for_user": [
+      "Which VPN client and version are you using, and does the error appear with a password prompt or an MFA prompt?",
+      "Did your work password change or expire recently, or did you get any lockout message?"
+    ],
+    "draft_reply": "Hi, thanks for flagging this before your 11:00 meeting. We're looking into the VPN authentication error now. We'll contact you using the details on your company record. Please don't share your password with anyone, including us. Could you tell us which VPN app you're using and whether you were asked for an MFA code? That will help us move faster."
+  },
+  "outlook": {
+    "category": "Email/M365",
+    "priority": "P3",
+    "priority_reason": "Only one user is affected and mail still arrives on their phone, so a workaround exists.",
+    "likely_cause": "The desktop Outlook profile has lost its connection to the mail server, often after a password change, expired sign-in, or network change. The phone still receiving mail suggests the account itself is working.",
+    "first_checks": [
+      "Confirm the laptop has internet access and try opening a website.",
+      "Check whether Outlook on the web shows new mail for this account.",
+      "Look at the Outlook status bar or File > Account Settings for any sign-in prompt or error code.",
+      "Sign out of the Outlook account and sign back in, or restart Outlook.",
+      "If still disconnected, check Credential Manager for stale Office or Microsoft entries and remove them, then restart."
+    ],
+    "route_to": "Service Desk",
+    "questions_for_user": [
+      "Did you change your password or get asked to sign in again recently?",
+      "Is there any error message when you click the Disconnected status or open Account Settings?"
+    ],
+    "draft_reply": "Hi, thanks for reporting this. Since your phone is still getting new emails, your account looks fine, and the issue is likely with the desktop Outlook connection. Could you please check that the laptop has internet access and tell us whether you were recently asked to sign in or change your password? If you see an error message, please note it down and send it to us. We'll take it from there."
+  },
+  "printer": {
+    "category": "Hardware",
+    "priority": "P2",
+    "priority_reason": "A whole team cannot print contracts today on two computers, and no workaround is mentioned.",
+    "likely_cause": "The shared 2nd-floor printer appears to have lost its network connection or changed IP, since it is offline from multiple PCs. The printer's own screen still shows an IP, so it may be powered on but unreachable.",
+    "first_checks": [
+      "Ping the printer IP shown on its screen from a team PC.",
+      "Check the printer's panel for network errors, or whether it is in sleep or error state.",
+      "Confirm the printer's network cable and switch port link lights are on.",
+      "Check whether the printer's IP address changed or a DHCP reservation exists.",
+      "If reachable by IP, re-add the printer on the affected PCs using that IP."
+    ],
+    "route_to": "IT Infrastructure",
+    "questions_for_user": [
+      "Does the printer's IP respond to ping from one of the affected PCs?",
+      "Is the printer panel showing any error message or paper/toner warning?"
+    ],
+    "draft_reply": "Hello, thanks for reporting this. We're sorry the 2nd floor printer is affected and that you need contracts printed today. We're looking into the printer's network connection now. Could you please let us know if the printer panel shows any error message, and whether the printer's IP responds from one of the affected computers? If you can print anything in the meantime, such as from another device, please let us know."
+  },
+  "locked": {
+    "category": "Account/Access",
+    "priority": "P2",
+    "priority_reason": "One user is fully blocked from logging in with no workaround in the ticket.",
+    "likely_cause": "The account was probably locked by the directory after repeated failed sign-in attempts. The ticket also includes a plaintext password, which should be treated as exposed and changed.",
+    "first_checks": [
+      "Verify the requester's identity against company HR or directory records, not the phone or email in the ticket.",
+      "Confirm the account is locked in the directory and check the lockout source and time.",
+      "Unlock the account only after identity is verified.",
+      "Check for other failed sign-ins from unexpected locations or devices, which could indicate an attack.",
+      "Once access is restored, ask the user to set a new password and confirm they can sign in."
+    ],
+    "route_to": "Service Desk",
+    "questions_for_user": [
+      "What is your employee ID or username as recorded by the company?",
+      "Which system or device are you trying to sign in to?"
+    ],
+    "draft_reply": "Hi, thanks for reaching out. We can help with your locked account. For your security, we need to confirm your identity through our company records before we unlock anything, so please reply with your employee ID or username. Also, please don't share passwords in tickets or emails. Since your password was included here, we recommend changing it once your access is restored. Which system are you trying to sign in to?"
+  },
+  "newhire": {
+    "category": "Onboarding",
+    "priority": "P4",
+    "priority_reason": "This is a planned new-starter request with a start date on Sunday, not an outage or blocked user.",
+    "likely_cause": "Standard onboarding request for a new Marketing employee needing a laptop, email account, and standard software. No fault is reported.",
+    "first_checks": [
+      "Confirm the new starter's full name, job title, and start date with the manager.",
+      "Check the Marketing role's standard software bundle and any licence needs.",
+      "Create the Microsoft 365 mailbox and user account, following the usual naming standard.",
+      "Assign an available laptop, image it, and install the standard and Marketing software.",
+      "Confirm the laptop is ready and set up before Sunday, and send the manager the login handover details."
+    ],
+    "route_to": "Service Desk",
+    "questions_for_user": [
+      "What is the new starter's full name and job title?",
+      "Are there any Marketing-specific applications beyond the usual software?"
+    ],
+    "draft_reply": "Hello, thank you for letting us know about the new Marketing starter on Sunday. We will prepare a laptop with email and the standard software. Could you please confirm the new starter's full name, job title, and any Marketing-specific applications they need? We will be in touch once everything is ready."
+  }
+}

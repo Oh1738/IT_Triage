@@ -1,0 +1,27 @@
+[
+  {
+    "id": "vpn",
+    "title": "VPN won't connect",
+    "text": "Since this morning my VPN won't connect from home. I get 'authentication failed' right after I click Connect. My home internet works fine. I have a client meeting at 11:00. My IP shows 10.20.30.40. Call me on 054-555-0142."
+  },
+  {
+    "id": "outlook",
+    "title": "Outlook not syncing",
+    "text": "Outlook on my laptop stopped syncing yesterday afternoon. New emails show up on my phone but not in the desktop app, and it says 'Disconnected' at the bottom. You can reach me at yossi.cohen@example.com."
+  },
+  {
+    "id": "printer",
+    "title": "Printer offline",
+    "text": "The printer on the 2nd floor shows as offline for everyone in our team. We tried from two computers. The printer screen says its IP is 192.168.1.50. We need to print contracts today. My desk phone is 03-555-0188."
+  },
+  {
+    "id": "locked",
+    "title": "Locked account",
+    "text": "I'm locked out after a few wrong tries. My password is Summer2026! and my email is maya.katz@example.com. Please unlock me, I can't log in to anything. +972-52-555-0173"
+  },
+  {
+    "id": "newhire",
+    "title": "Laptop for a new employee",
+    "text": "We have a new employee starting in Marketing on Sunday. Please prepare a laptop with email and the usual software. Manager contact: ronit.bar@example.com"
+  }
+]
