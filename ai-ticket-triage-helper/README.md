@@ -81,11 +81,11 @@ password, an email address and a phone number.
 Windows PowerShell with Python 3. No API key is needed for the offline demo.
 
 ```powershell
-git clone https://github.com/Oh1738/ai-ticket-triage-helper.git
+git clone https://github.com/Oh1738/IT_Triage.git
 ```
 
 ```powershell
-cd ai-ticket-triage-helper
+cd IT_Triage/ai-ticket-triage-helper
 ```
 
 ```powershell
